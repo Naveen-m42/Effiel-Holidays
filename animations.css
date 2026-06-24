@@ -1,0 +1,6 @@
+/* ─── GSAP ANIMATION UTILITIES ─── */
+.hidden { opacity: 0; }
+
+/* ─── PARALLAX LAYERS ─── */
+.parallax-bg { will-change: transform; }
+.parallax-el { will-change: transform; }

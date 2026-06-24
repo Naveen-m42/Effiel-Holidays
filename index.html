@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Eiffel Holidays Tour & Travels - Premium luxury group tours across India. Ooty, Goa, Kerala, Rajasthan and more with AC sleeper buses, home-made food and professional photography." />
+  <link rel="stylesheet" href="animations.css" />
+  <meta name="keywords"
+    content="Eiffel Holidays, Tour Travels, Group Tours India, Luxury Bus Tours, Ooty, Goa, Kerala, Rajasthan, Munnar, Coorg" />
+  <title>Eiffel Holidays | Premium Tour & Travels</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <img src="logo.png" alt="Eiffel Holidays" />
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar"></div>
+      </div>
+      <span class="loader-text">Crafting Your Dream Journey...</span>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="logo.png" alt="Eiffel Holidays" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#trips" class="nav-link">Trips</a></li>
+        <li><a href="#fleet" class="nav-link">Fleet</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Book Now</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <!-- Three.js Canvas -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Parallax BG (hero_bg.png is included in the project) -->
+    <div class="hero-bg" id="heroBg">
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i> Premium Group Tours Since 2018
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-top">Discover</span>
+        <span class="hero-title-main">Extraordinary</span>
+        <span class="hero-title-sub italic-text">Journeys</span>
+      </h1>
+      <p class="hero-description">
+        Luxury group travel redefined — AC Sleeper Coaches, Home-made Meals,<br />
+        Professional Photography & Memories for a Lifetime.
+      </p>
+      <div class="hero-actions">
+        <a href="#trips" class="btn-primary">
+          <span>Explore Trips</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#about" class="btn-outline">
+          <i class="fas fa-play-circle"></i>
+          <span>Our Story</span>
+        </a>
+      </div>
+      <div class="hero-stats gsap-fade-up">
+        <div class="hero-stat">
+          <span class="stat-num" data-count="2500">0</span><span>+</span>
+          <span class="stat-label">Happy Travelers</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-count="150">0</span><span>+</span>
+          <span class="stat-label">Trips Completed</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-count="25">0</span><span>+</span>
+          <span class="stat-label">Destinations</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>✈ Ooty</span>
+      <span>✈ Goa</span>
+      <span>✈ Kerala</span>
+      <span>✈ Rajasthan</span>
+      <span>✈ Munnar</span>
+      <span>✈ Coorg</span>
+      <span>✈ Pondicherry</span>
+      <span>✈ Kodaikanal</span>
+      <span>✈ Manali</span>
+      <span>✈ Shimla</span>
+      <span>✈ Ooty</span>
+      <span>✈ Goa</span>
+      <span>✈ Kerala</span>
+      <span>✈ Rajasthan</span>
+      <span>✈ Munnar</span>
+      <span>✈ Coorg</span>
+      <span>✈ Pondicherry</span>
+      <span>✈ Kodaikanal</span>
+      <span>✈ Manali</span>
+      <span>✈ Shimla</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about section-padding">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-stack">
+            <div class="about-img-main parallax-el" data-speed="0.05">
+              <img src="bus.jpg" alt="Eiffel Holidays Luxury Bus" />
+              <div class="about-img-badge">
+                <i class="fas fa-award"></i>
+                <div>
+                  <strong>Premium</strong>
+                  <span>AC Sleeper Fleet</span>
+                </div>
+              </div>
+            </div>
+            <div class="about-img-float parallax-el" data-speed="-0.08">
+              <img src="logo.png" alt="Eiffel Holidays" />
+            </div>
+            <div class="about-experience-tag">
+              <span class="exp-num">7+</span>
+              <span class="exp-text">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="section-tag">About Eiffel Holidays</div>
+          <h2 class="section-title">We Don't Just Plan Trips, <em>We Craft Memories</em></h2>
+          <p class="about-lead">
+            Eiffel Holidays Tour & Travels is your premier group travel partner, delivering unmatched luxury and comfort
+            across India's most breathtaking destinations.
+          </p>
+          <p class="about-text">
+            Founded with a passion for extraordinary travel experiences, we specialize in meticulously planned group
+            tours with our premium AC sleeper bus fleet, home-cooked meals, professional trip photography, and a
+            dedicated team that treats every traveler like family.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="feature-icon">
+                <i class="fas fa-bus"></i>
+              </div>
+              <div class="feature-info">
+                <strong>Premium AC Sleeper Fleet</strong>
+                <span>Luxury coaches with sleeper berths for overnight comfort</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">
+                <i class="fas fa-utensils"></i>
+              </div>
+              <div class="feature-info">
+                <strong>Home-Made Meals</strong>
+                <span>Delicious fresh meals prepared with love on every trip</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">
+                <i class="fas fa-camera"></i>
+              </div>
+              <div class="feature-info">
+                <strong>Professional Photography</strong>
+                <span>Expert photographers to capture every precious moment</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <div class="feature-info">
+                <strong>Safe & Secure Travel</strong>
+                <span>Experienced drivers and 24/7 trip coordinator support</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn-primary">Plan Your Trip <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US SECTION ===== -->
+  <section class="why-us section-padding">
+    <div class="why-us-bg parallax-bg" data-speed="0.3"></div>
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Why Choose Us</div>
+        <h2 class="section-title">The <em>Eiffel Holidays</em> Difference</h2>
+        <p class="section-sub">Everything we do is crafted to give you the most comfortable, memorable, and value-packed
+          group travel experience.</p>
+      </div>
+      <div class="why-cards">
+        <div class="why-card" data-index="1">
+          <div class="why-card-icon">
+            <i class="fas fa-couch"></i>
+          </div>
+          <h3>Sleeper Comfort</h3>
+          <p>Travel overnight in spacious AC sleeper berths — wake up refreshed at your destination.</p>
+        </div>
+        <div class="why-card" data-index="2">
+          <div class="why-card-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Home Food</h3>
+          <p>Freshly cooked home-style meals at every stop. No compromise on taste or hygiene.</p>
+        </div>
+        <div class="why-card" data-index="3">
+          <div class="why-card-icon">
+            <i class="fas fa-image"></i>
+          </div>
+          <h3>Pro Photography</h3>
+          <p>Dedicated photographers ensure you have stunning photos from every destination.</p>
+        </div>
+        <div class="why-card" data-index="4">
+          <div class="why-card-icon">
+            <i class="fas fa-rupee-sign"></i>
+          </div>
+          <h3>Best Value</h3>
+          <p>Premium experiences at prices that make luxury travel accessible for everyone.</p>
+        </div>
+        <div class="why-card" data-index="5">
+          <div class="why-card-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Community Feel</h3>
+          <p>Travel with like-minded people. Make friends that last a lifetime on every trip.</p>
+        </div>
+        <div class="why-card" data-index="6">
+          <div class="why-card-icon">
+            <i class="fas fa-map-marked-alt"></i>
+          </div>
+          <h3>Expert Planning</h3>
+          <p>Every detail planned — hotels, sightseeing, activities — all handled for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3D GLOBE SECTION ===== -->
+  <section class="globe-section">
+    <div class="container">
+      <div class="globe-wrap">
+        <div class="globe-text">
+          <div class="section-tag">Our Reach</div>
+          <h2 class="section-title">Exploring India, <em>One Journey</em> at a Time</h2>
+          <p>From the mist-covered hills of Ooty to the golden sands of Goa, the serene backwaters of Kerala to the
+            royal forts of Rajasthan — we take you everywhere worth going.</p>
+          <ul class="globe-destinations">
+            <li><i class="fas fa-map-pin"></i> South India — Ooty, Coorg, Munnar, Kodaikanal</li>
+            <li><i class="fas fa-map-pin"></i> West India — Goa, Mumbai, Rajasthan</li>
+            <li><i class="fas fa-map-pin"></i> North India — Manali, Shimla, Mussoorie</li>
+            <li><i class="fas fa-map-pin"></i> East India — Darjeeling, Sikkim, Meghalaya</li>
+          </ul>
+          <a href="#trips" class="btn-primary">View All Trips <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="globe-canvas-wrap">
+          <canvas id="globe-canvas"></canvas>
+          <div class="globe-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRIPS SECTION ===== -->
+  <section id="trips" class="trips section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Our Packages</div>
+        <h2 class="section-title">Popular <em>Trip Packages</em></h2>
+        <p class="section-sub">Handcrafted itineraries designed for comfort, adventure, and unforgettable memories.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="trip-filters">
+        <button class="filter-btn active" data-filter="all">All Trips</button>
+        <button class="filter-btn" data-filter="south">South India</button>
+        <button class="filter-btn" data-filter="north">North India</button>
+        <button class="filter-btn" data-filter="beach">Beach Getaways</button>
+        <button class="filter-btn" data-filter="hills">Hill Stations</button>
+      </div>
+
+      <div class="trips-grid" id="tripsGrid">
+
+        <!-- Trip Card 1 -->
+        <div class="trip-card" data-category="hills south">
+          <div class="trip-card-img">
+            <div class="trip-img-bg"
+              style="background-image: url('ooty_trip.png'); background-size: cover; background-position: center;">
+            </div>
+            <div class="trip-badge">⭐ Bestseller</div>
+            <div class="trip-overlay">
+              <a href="#contact" class="trip-book-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="trip-info">
+            <div class="trip-meta">
+              <span><i class="fas fa-clock"></i> 4 Nights / 5 Days</span>
+              <span><i class="fas fa-users"></i> Group Tour</span>
+            </div>
+            <h3>Ooty & Kodaikanal Explorer</h3>
+            <p>Misty mountains, tea gardens, boat rides & the iconic Nilgiri Mountain Railway</p>
+            <div class="trip-includes">
+              <span><i class="fas fa-bus"></i> AC Sleeper</span>
+              <span><i class="fas fa-utensils"></i> Meals</span>
+              <span><i class="fas fa-camera"></i> Photos</span>
+            </div>
+            <div class="trip-footer">
+              <div class="trip-price">
+                <span class="price-from">From</span>
+                <span class="price-amount">₹7,999</span>
+                <span class="price-per">/ person</span>
+              </div>
+              <a href="#contact" class="trip-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip Card 2 -->
+        <div class="trip-card" data-category="beach">
+          <div class="trip-card-img">
+            <div class="trip-img-bg"
+              style="background-image: url('goa_trip.png'); background-size: cover; background-position: center;">
+            </div>
+            <div class="trip-badge hot">🔥 Most Popular</div>
+            <div class="trip-overlay">
+              <a href="#contact" class="trip-book-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="trip-info">
+            <div class="trip-meta">
+              <span><i class="fas fa-clock"></i> 3 Nights / 4 Days</span>
+              <span><i class="fas fa-users"></i> Group Tour</span>
+            </div>
+            <h3>Goa Beach Fiesta</h3>
+            <p>Golden beaches, Portuguese architecture, water sports & vibrant nightlife experience</p>
+            <div class="trip-includes">
+              <span><i class="fas fa-bus"></i> AC Sleeper</span>
+              <span><i class="fas fa-utensils"></i> Meals</span>
+              <span><i class="fas fa-camera"></i> Photos</span>
+            </div>
+            <div class="trip-footer">
+              <div class="trip-price">
+                <span class="price-from">From</span>
+                <span class="price-amount">₹8,499</span>
+                <span class="price-per">/ person</span>
+              </div>
+              <a href="#contact" class="trip-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip Card 3 -->
+        <div class="trip-card" data-category="south">
+          <div class="trip-card-img">
+            <div class="trip-img-bg"
+              style="background-image: url('kerala_trip.png'); background-size: cover; background-position: center;">
+            </div>
+            <div class="trip-badge new">✨ New Package</div>
+            <div class="trip-overlay">
+              <a href="#contact" class="trip-book-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="trip-info">
+            <div class="trip-meta">
+              <span><i class="fas fa-clock"></i> 5 Nights / 6 Days</span>
+              <span><i class="fas fa-users"></i> Group Tour</span>
+            </div>
+            <h3>Kerala Backwaters & Munnar</h3>
+            <p>Serene backwaters, houseboat stays, Munnar tea estates & Alleppey lagoons</p>
+            <div class="trip-includes">
+              <span><i class="fas fa-bus"></i> AC Sleeper</span>
+              <span><i class="fas fa-utensils"></i> Meals</span>
+              <span><i class="fas fa-camera"></i> Photos</span>
+            </div>
+            <div class="trip-footer">
+              <div class="trip-price">
+                <span class="price-from">From</span>
+                <span class="price-amount">₹11,999</span>
+                <span class="price-per">/ person</span>
+              </div>
+              <a href="#contact" class="trip-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip Card 4 -->
+        <div class="trip-card" data-category="north">
+          <div class="trip-card-img">
+            <div class="trip-img-bg"
+              style="background-image: url('https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=800'); background-size: cover; background-position: center;">
+            </div>
+            <div class="trip-badge">👑 Royal Experience</div>
+            <div class="trip-overlay">
+              <a href="#contact" class="trip-book-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="trip-info">
+            <div class="trip-meta">
+              <span><i class="fas fa-clock"></i> 6 Nights / 7 Days</span>
+              <span><i class="fas fa-users"></i> Group Tour</span>
+            </div>
+            <h3>Rajasthan Royal Heritage</h3>
+            <p>Golden forts, desert safaris, camel rides, royal palaces & Jaipur pink city</p>
+            <div class="trip-includes">
+              <span><i class="fas fa-bus"></i> AC Sleeper</span>
+              <span><i class="fas fa-utensils"></i> Meals</span>
+              <span><i class="fas fa-camera"></i> Photos</span>
+            </div>
+            <div class="trip-footer">
+              <div class="trip-price">
+                <span class="price-from">From</span>
+                <span class="price-amount">₹14,999</span>
+                <span class="price-per">/ person</span>
+              </div>
+              <a href="#contact" class="trip-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip Card 5 -->
+        <div class="trip-card" data-category="hills south">
+          <div class="trip-card-img">
+            <div class="trip-img-bg"
+              style="background-image: url('coorg_trip.png'); background-size: cover; background-position: center;">
+            </div>
+            <div class="trip-badge">🌿 Nature Escape</div>
+            <div class="trip-overlay">
+              <a href="#contact" class="trip-book-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="trip-info">
+            <div class="trip-meta">
+              <span><i class="fas fa-clock"></i> 2 Nights / 3 Days</span>
+              <span><i class="fas fa-users"></i> Group Tour</span>
+            </div>
+            <h3>Coorg Coffee Trails</h3>
+            <p>Scotland of India — lush coffee estates, Abbey Falls, Raja's Seat & scenic landscapes</p>
+            <div class="trip-includes">
+              <span><i class="fas fa-bus"></i> AC Sleeper</span>
+              <span><i class="fas fa-utensils"></i> Meals</span>
+              <span><i class="fas fa-camera"></i> Photos</span>
+            </div>
+            <div class="trip-footer">
+              <div class="trip-price">
+                <span class="price-from">From</span>
+                <span class="price-amount">₹5,499</span>
+                <span class="price-per">/ person</span>
+              </div>
+              <a href="#contact" class="trip-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip Card 6 -->
+        <div class="trip-card" data-category="north hills">
+          <div class="trip-card-img">
+            <div class="trip-img-bg"
+              style="background-image: url('manali_trip.png'); background-size: cover; background-position: center;">
+            </div>
+            <div class="trip-badge">❄️ Snow Adventure</div>
+            <div class="trip-overlay">
+              <a href="#contact" class="trip-book-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="trip-info">
+            <div class="trip-meta">
+              <span><i class="fas fa-clock"></i> 7 Nights / 8 Days</span>
+              <span><i class="fas fa-users"></i> Group Tour</span>
+            </div>
+            <h3>Manali & Shimla Snowfall</h3>
+            <p>Snow-capped peaks, Rohtang Pass, Solang Valley & the scenic Shimla hill station</p>
+            <div class="trip-includes">
+              <span><i class="fas fa-bus"></i> AC Sleeper</span>
+              <span><i class="fas fa-utensils"></i> Meals</span>
+              <span><i class="fas fa-camera"></i> Photos</span>
+            </div>
+            <div class="trip-footer">
+              <div class="trip-price">
+                <span class="price-from">From</span>
+                <span class="price-amount">₹17,999</span>
+                <span class="price-per">/ person</span>
+              </div>
+              <a href="#contact" class="trip-cta">Enquire <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="trips-cta-wrap">
+        <p>Can't find your dream destination? We plan custom trips too!</p>
+        <a href="#contact" class="btn-primary">Request Custom Trip <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FLEET SECTION ===== -->
+  <section id="fleet" class="fleet section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Our Fleet</div>
+        <h2 class="section-title">Travel in <em>Premium Comfort</em></h2>
+        <p class="section-sub">Our luxury AC sleeper coaches are meticulously maintained to ensure the safest, most
+          comfortable journey possible.</p>
+      </div>
+
+      <div class="fleet-showcase">
+        <div class="fleet-main-img parallax-el" data-speed="0.04">
+          <img src="bus.jpg" alt="Nayakan - Eiffel Holidays Premium Bus" />
+          <div class="fleet-img-badge">
+            <i class="fas fa-star"></i> "Nayakan" - Our Flagship Coach
+          </div>
+        </div>
+
+        <div class="fleet-features">
+          <div class="fleet-feature">
+            <div class="fleet-feature-icon"><i class="fas fa-snowflake"></i></div>
+            <div class="fleet-feature-info">
+              <h4>Powerful AC System</h4>
+              <p>Multi-zone climate control for perfect temperature at all times</p>
+            </div>
+          </div>
+          <div class="fleet-feature">
+            <div class="fleet-feature-icon"><i class="fas fa-bed"></i></div>
+            <div class="fleet-feature-info">
+              <h4>Sleeper Berths</h4>
+              <p>Spacious upper and lower sleeper berths for overnight comfort</p>
+            </div>
+          </div>
+          <div class="fleet-feature">
+            <div class="fleet-feature-icon"><i class="fas fa-wifi"></i></div>
+            <div class="fleet-feature-info">
+              <h4>Entertainment</h4>
+              <p>LED screens, music system & charging ports at every seat</p>
+            </div>
+          </div>
+          <div class="fleet-feature">
+            <div class="fleet-feature-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="fleet-feature-info">
+              <h4>Safety First</h4>
+              <p>GPS tracked, CCTV equipped, licensed & experienced drivers</p>
+            </div>
+          </div>
+          <div class="fleet-feature">
+            <div class="fleet-feature-icon"><i class="fas fa-soap"></i></div>
+            <div class="fleet-feature-info">
+              <h4>Hygiene Maintained</h4>
+              <p>Deep-cleaned and sanitized before every trip departure</p>
+            </div>
+          </div>
+          <div class="fleet-feature">
+            <div class="fleet-feature-icon"><i class="fas fa-suitcase"></i></div>
+            <div class="fleet-feature-info">
+              <h4>Ample Luggage Space</h4>
+              <p>Dedicated undercarriage storage for all your travel bags</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE COUNTER ===== -->
+  <section class="experience-section">
+    <div class="exp-bg-overlay"></div>
+    <div class="container">
+      <div class="exp-counters">
+        <div class="exp-counter">
+          <i class="fas fa-users"></i>
+          <span class="counter" data-count="2500">0</span><span>+</span>
+          <p>Happy Travelers</p>
+        </div>
+        <div class="exp-counter">
+          <i class="fas fa-route"></i>
+          <span class="counter" data-count="150">0</span><span>+</span>
+          <p>Trips Completed</p>
+        </div>
+        <div class="exp-counter">
+          <i class="fas fa-map-marked-alt"></i>
+          <span class="counter" data-count="25">0</span><span>+</span>
+          <p>Destinations</p>
+        </div>
+        <div class="exp-counter">
+          <i class="fas fa-star"></i>
+          <span class="counter" data-count="4">0</span><span>.9★</span>
+          <p>Average Rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section id="gallery" class="gallery section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Trip Gallery</div>
+        <h2 class="section-title">Moments That <em>Last Forever</em></h2>
+        <p class="section-sub">Glimpses of the joy, adventure and magic from our unforgettable tours.</p>
+      </div>
+    </div>
+
+    <div class="gallery-masonry">
+      <div class="gallery-item g-tall"
+        style="background-image: url('ooty_trip.png'); background-size: cover; background-position: center;">
+        <div class="gallery-item-overlay">
+          <span>Ooty Hills</span>
+        </div>
+      </div>
+      <div class="gallery-item"
+        style="background-image: url('goa_trip.png'); background-size: cover; background-position: center;">
+        <div class="gallery-item-overlay"><span>Goa Beach</span></div>
+      </div>
+      <div class="gallery-item"
+        style="background-image: url('https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=800'); background-size: cover; background-position: center;">
+        <div class="gallery-item-overlay"><span>Rajasthan Fort</span></div>
+      </div>
+      <div class="gallery-item g-wide"
+        style="background-image: url('kerala_trip.png'); background-size: cover; background-position: center;">
+        <div class="gallery-item-overlay"><span>Kerala Backwaters</span></div>
+      </div>
+      <div class="gallery-item"
+        style="background-image: url('manali_trip.png'); background-size: cover; background-position: center;">
+        <div class="gallery-item-overlay"><span>Manali Snow</span></div>
+      </div>
+      <div class="gallery-item"
+        style="background-image: url('coorg_trip.png'); background-size: cover; background-position: center;">
+        <div class="gallery-item-overlay"><span>Coorg Estates</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS SECTION ===== -->
+  <section id="testimonials" class="testimonials section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Traveler Stories</div>
+        <h2 class="section-title">What Our <em>Travelers Say</em></h2>
+        <p class="section-sub">Real experiences from real travelers who explored India with us.</p>
+      </div>
+
+      <div class="swiper testimonial-swiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testi-text">"Eiffel Holidays made our Ooty trip absolutely magical! The bus was so comfortable,
+                food was home-like, and the photographers captured every moment beautifully. Can't wait for our next
+                trip!"</p>
+              <div class="testi-author">
+                <div class="testi-avatar">RK</div>
+                <div class="testi-info">
+                  <strong>Rajesh Kumar</strong>
+                  <span>Chennai → Ooty Trip</span>
+                </div>
+                <div class="testi-quote"><i class="fas fa-quote-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testi-text">"The Kerala backwaters trip was a dream come true. The houseboat stay, the food, the
+                sunset — everything was perfectly organized. Eiffel Holidays exceeded every expectation!"</p>
+              <div class="testi-author">
+                <div class="testi-avatar">PM</div>
+                <div class="testi-info">
+                  <strong>Priya Menon</strong>
+                  <span>Bangalore → Kerala Trip</span>
+                </div>
+                <div class="testi-quote"><i class="fas fa-quote-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testi-text">"Goa with Eiffel Holidays was the best trip of my life! The group was amazing, the
+                sleeper bus was super comfy, and the trip coordinator handled everything. 100% recommended!"</p>
+              <div class="testi-author">
+                <div class="testi-avatar">AS</div>
+                <div class="testi-info">
+                  <strong>Arun Sharma</strong>
+                  <span>Hyderabad → Goa Trip</span>
+                </div>
+                <div class="testi-quote"><i class="fas fa-quote-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testi-text">"Rajasthan was always on my bucket list and Eiffel Holidays made it unforgettable.
+                The camel safari, the fort visits, the cultural experiences — everything was world-class!"</p>
+              <div class="testi-author">
+                <div class="testi-avatar">SR</div>
+                <div class="testi-info">
+                  <strong>Supriya Rao</strong>
+                  <span>Coimbatore → Rajasthan Trip</span>
+                </div>
+                <div class="testi-quote"><i class="fas fa-quote-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <p class="testi-text">"Traveled with my family of 8 — Eiffel Holidays handled everything perfectly. The
+                kids loved the bus, the food was excellent, and we made so many new friends on the trip!"</p>
+              <div class="testi-author">
+                <div class="testi-avatar">VN</div>
+                <div class="testi-info">
+                  <strong>Vijay Narayan</strong>
+                  <span>Madurai → Coorg Trip</span>
+                </div>
+                <div class="testi-quote"><i class="fas fa-quote-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Plan Your <em>Dream Journey</em> Today</h2>
+        <p class="section-sub">Ready to explore? Fill in your details and our travel experts will get back to you within
+          24 hours.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <h3>Contact Information</h3>
+            <p>We're here to make your travel dreams a reality. Reach out and let's start planning!</p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+                <div class="contact-item-info">
+                  <strong>Call Us</strong>
+                  <a href="tel:+919876543210">+91 98765 43210</a>
+                  <a href="tel:+919876543211">+91 98765 43211</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fab fa-whatsapp"></i></div>
+                <div class="contact-item-info">
+                  <strong>WhatsApp</strong>
+                  <a href="https://wa.me/919876543210">+91 98765 43210</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-item-info">
+                  <strong>Email Us</strong>
+                  <a href="mailto:info@eiffelholidays.com">info@eiffelholidays.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="contact-item-info">
+                  <strong>Visit Us</strong>
+                  <span>Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+              <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="contactForm" class="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="destination">Preferred Destination</label>
+                <select id="destination" name="destination">
+                  <option value="">Select Destination</option>
+                  <option>Ooty & Kodaikanal</option>
+                  <option>Goa</option>
+                  <option>Kerala & Munnar</option>
+                  <option>Rajasthan</option>
+                  <option>Coorg</option>
+                  <option>Manali & Shimla</option>
+                  <option>Custom Trip</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="travelers">Number of Travelers</label>
+                <select id="travelers" name="travelers">
+                  <option value="">Select</option>
+                  <option>1-5 people</option>
+                  <option>6-15 people</option>
+                  <option>16-30 people</option>
+                  <option>30+ people</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="travel-date">Preferred Travel Date</label>
+              <input type="date" id="travel-date" name="travel-date" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Special Requirements</label>
+              <textarea id="message" name="message" rows="4"
+                placeholder="Tell us about your travel plans, special requirements, or any questions..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit">
+              <span>Send Enquiry</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+          <div id="formSuccess" class="form-success" style="display:none">
+            <i class="fas fa-check-circle"></i>
+            <h3>Thank you! We'll be in touch soon.</h3>
+            <p>Our travel expert will contact you within 24 hours to help plan your perfect trip.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="logo.png" alt="Eiffel Holidays" class="footer-logo" />
+            <p>Eiffel Holidays Tour & Travels — Creating premium group travel experiences across India with luxury
+              coaches, home-made food, and professional photography since 2018.</p>
+            <div class="footer-socials">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="footer-links-group">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#trips">Trip Packages</a></li>
+              <li><a href="#fleet">Our Fleet</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-group">
+            <h4>Popular Trips</h4>
+            <ul>
+              <li><a href="#contact">Ooty & Kodaikanal</a></li>
+              <li><a href="#contact">Goa Beach Fiesta</a></li>
+              <li><a href="#contact">Kerala Backwaters</a></li>
+              <li><a href="#contact">Rajasthan Heritage</a></li>
+              <li><a href="#contact">Coorg Coffee Trails</a></li>
+              <li><a href="#contact">Manali Snowfall</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-group">
+            <h4>Contact</h4>
+            <ul class="footer-contact-list">
+              <li><i class="fas fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+              <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919876543210">WhatsApp Us</a></li>
+              <li><i class="fas fa-envelope"></i> <a href="mailto:info@eiffelholidays.com">info@eiffelholidays.com</a>
+              </li>
+              <li><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Eiffel Holidays Tour & Travels. All rights reserved. Made with <i class="fas fa-heart"
+            style="color:#e84393"></i> for Travelers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
